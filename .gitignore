@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+cookies.json
+*.cookies.json
+outputs/
+downloads/
+transcripts/
+downloaded/
+.DS_Store
+Thumbs.db

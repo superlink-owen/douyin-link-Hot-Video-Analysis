@@ -1,0 +1,3 @@
+display_name: 抖音选题价值研究
+short_description: 按价值输出筛选抖音关键词热门视频样本
+default_prompt: 输入一个关键词，找出抖音近期值得深挖的选题样本。
